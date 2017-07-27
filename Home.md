@@ -1,4 +1,4 @@
 
-撸尔山最新地址：LU2106.COM--LU2107.COM--LU2108.COM
+撸尔山最新地址：http://lu2106.com
 
-发送任意内容获取最新地址邮箱lu23com@gmail.com
+发送任意内容获取最新地址邮箱lu2320com@gmail.com
